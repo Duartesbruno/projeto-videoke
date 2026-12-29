@@ -10,6 +10,7 @@ const genreOptions = [
     ["hip hop", "Hip Hop"],
     ["hino", "Hino"],
     ["infantil", "Infantil"],
+    ["k-pop", "K-POP"],
     ["lambada", "Lambada"],
     ["latino", "Latino"],
     ["marchinhas carnaval", "Marchinhas Carnaval"],
@@ -32,6 +33,7 @@ const languageOptions = [
     ["EUA", "Inglês"],
     ["FRA", "Francês"],
     ["ITA", "Italiano"],
+    ["KOR", "Coreano"],
 ];
 
 export default function FiltersMenu({ selectedFilters = [], onApply, onClose }) {
