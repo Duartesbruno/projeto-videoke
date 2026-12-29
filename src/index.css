@@ -194,6 +194,7 @@ h1 {
   height: 16px;
   object-fit: contain;
   display: block;
+  filter: brightness(0) saturate(100%) invert(52%) sepia(1%) saturate(1802%) hue-rotate(17deg) brightness(90%) contrast(80%);
 }
 
 /* TABLE */
