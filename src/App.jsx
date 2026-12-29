@@ -57,7 +57,7 @@ function App() {
 
         const rowValues = new Set(
           normalizeText(row[field])
-            .replace(/[-,/;|]/g, "|")
+            .replace(/\s+-\s+|[,\/;|]/g, "|")
             .split("|")
             .map((value) => value.trim())
             .filter(Boolean)
