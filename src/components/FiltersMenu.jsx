@@ -10,7 +10,7 @@ const genreOptions = [
     ["hip hop", "Hip Hop"],
     ["hino", "Hino"],
     ["infantil", "Infantil"],
-    ["k-pop", "K-POP"],
+    ["k-pop", "K-Pop"],
     ["lambada", "Lambada"],
     ["latino", "Latino"],
     ["marchinhas carnaval", "Marchinhas Carnaval"],
